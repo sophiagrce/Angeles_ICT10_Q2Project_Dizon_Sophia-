@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sophia University</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            background-color: #1a3b70; 
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        nav .brand {
+            color: white;
+            font-weight: bold;
+            font-size: 1.7rem;
+            text-decoration: none;
+        }
+        nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+        nav .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .card-section {
+            max-width: 900px;
+            margin: 50px auto;
+            border-radius: 12px;
+            display: flex;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .card-left, .card-right {
+            flex: 1;
+            padding: 40px 30px;
+            color: white;
+        }
+
+        .card-left {
+            background-color: #1a3b70; 
+        }
+
+        .card-left h1 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .card-left p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .card-right {
+            background-color: #343a40; 
+        }
+
+        .card-right h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .card-right p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        .campus-image img {
+            width: 100%;           
+            height: 80vh;         
+            object-fit: cover;     
+            display: block;      
+       }
+        @media (max-width: 768px) {
+            .card-section {
+                flex-direction: column;
+            }
+            .card-left, .card-right {
+                padding: 30px 20px;
+            }
+        }
+        footer {
+            text-align: center;
+            margin: 50px 0 20px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <span class="brand">Sophia University</span>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gwa.html">GWA Calculator</a>
+        <a href="clubs.html">Clubs</a>
+    </div>
+</nav>
+    <section>
+    <div class="campus-image">
+    <img src="university.jpg" alt="Campus">
+    </div>
+
+    <div style="max-width: 1500px; margin: auto; display: flex;">
+        <div style="flex:1; padding: 30px; background-color: #1a3b70; color: white;">
+            <h1>Welcome to Sophia University</h1>
+            <p><strong>Since:</strong> 1997</p>
+            <p>Your starting point for creativity and new ideas. Join a community where bold ideas shine.</p>
+        </div>
+        <div style="flex:1; padding: 30px; background-color: #343a40; color: white;">
+            <h2>About Our School</h2>
+            <p>Sophia University is a place where curiosity meets opportunity. From tech labs and art studios to clubs and online communities, we spark ideas, develop talents, and build lasting connections.
+               Our mission: Glow. Grow. Go Beyond. We empower students to be bold, creative, and make a meaningful impact in the world.</p>
+        </div>
+    </div>
+</section>
+</section>
+
+<footer>
+    <p>&copy; 2026 Sophia University. All rights reserved. Glow. Grow. Go Beyond.</p>
+</footer>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>

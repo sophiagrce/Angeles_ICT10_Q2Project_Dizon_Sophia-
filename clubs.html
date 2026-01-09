@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Clubs - Sophia University</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <style>
+        body, html {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100%; 
+        }
+
+        nav {
+            background-color: #1a3b70;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .brand {
+            color: white;
+            font-size: 1.7rem;
+            font-weight: bold;
+        }
+        nav .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+        nav .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        
+        .club-picture-container {
+            position: relative;
+            width: 100%;
+            min-height: 100vh; 
+        }
+        .club-picture-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+        }
+
+        .club-box {
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     background-color: rgba(255,255,255,0.95);
+     padding: 30px;              
+     border: 2px solid #1a3b70;
+     border-radius: 12px;
+     width: 450px;              
+     max-width: 90%;              
+     text-align: center;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+     overflow: auto;            
+     max-height: 80vh;           
+}
+        select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 6px;
+            border: 1px solid #1a3b70;
+        }
+        button {
+            background-color: #1a3b70;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #162a55;
+        }
+
+        #info {
+            margin-top: 10px;
+            background-color: #f8f9fa;
+            border: 1px solid #1a3b70;
+            padding: 10px;
+            border-radius: 6px;
+            display: none;
+            white-space: pre-wrap;
+            font-size: 0.95rem;
+        }
+
+        .footer-overlay {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            text-align: center;
+            background-color: rgba(0,0,0,0.5);
+            color: white;
+            padding: 10px 0;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <span class="brand">Sophia University</span>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gwa.html">GWA Calculator</a>
+        <a href="clubs.html">Clubs</a>
+    </div>
+</nav>
+
+<div class="club-picture-container">
+    <img src="club.jpg" alt="Club Picture">
+
+    <div class="club-box">
+        <h2>Clubs</h2>
+
+        <label for="club">Select a club:</label>
+        <select id="club">
+            <option value="choose"> Choose a Club </option>
+            <option value="science">Science Club</option>
+            <option value="arts">Arts Club</option>
+            <option value="debate">Debate Club</option>
+            <option value="music">Music Club</option>
+            <option value="literature">Literature Club</option>
+        </select>
+
+        <button py-click="information">Show Club Information</button>
+
+        <div id="info">
+            <pre id="clubinfo"></pre>
+        </div>
+    </div>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
